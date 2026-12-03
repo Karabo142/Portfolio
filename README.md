@@ -297,10 +297,3 @@ We completed all three sprint tasks within the week, and our presentations were 
 
 [View the UniMarket Trello board](https://trello.com/b/HI2GaCZ5/unimarket?classId=f5994848-7838-4e85-89a6-2e3fa5e010df&assignmentId=db17074e-4572-4737-acb7-1bd71e259fa0&submissionId=fae0da5f-cad8-303f-fbae-ba542069202a)
 
-*Caption: Trello cards showing the navigation map and walkthrough slides completed in the 28–31 July sprint.*
-
-![Trello sprint cards](images/trello-sprint-cards.png)
-
-*Caption: Logbook entry recording the two blockers (screen count and time management) and how we resolved them.*
-
-![Logbook blockers](images/logbook-blockers.png)
