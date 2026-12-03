@@ -1,9 +1,12 @@
-# Karabo Mpalakane
+# Portfolio
+## Karabo Mpalakane
+
+---
 
 ## Contact Information
-- **Email:** 240154770@mycput.ac.za  
-- **Phone:** 063 495 0909  
-- **Address:** 6 Browning Road, Salt River, Cape Town  
+- **Email:** `240154770@mycput.ac.za`
+- **Phone:** 063 495 0909
+- **Address:** 6 Browning Road, Salt River, Cape Town
 
 ---
 
@@ -13,21 +16,21 @@ Dedicated ICT in Multimedia student with a strong interest in software developme
 ---
 
 ## Education
-**Diploma in ICT: Multimedia Applications**  
-Cape Peninsula University of Technology  
+**Diploma in ICT: Multimedia Applications**
+Cape Peninsula University of Technology
 2024 – Present (Final Year)
 
-**National Senior Certificate (Matric)**  
-Oosrand Secondary School  
-Completed in 2022  
+**National Senior Certificate (Matric)**
+Oosrand Secondary School
+Completed in 2022
 
 ---
 
 ## Technical Skills
-- **Programming Languages:** Java, PHP, JavaScript  
-- **Web Development:** HTML5, CSS3  
-- **Database:** MySQL  
-- **Tools:** Visual Studio Code, XAMPP, MySQL Workbench  
+- **Programming Languages:** Java, PHP, JavaScript
+- **Web Development:** HTML5, CSS3
+- **Database:** MySQL
+- **Tools:** Visual Studio Code, XAMPP, MySQL Workbench
 - **Design & UI/UX:** Figma (wireframing, prototyping, UI design)
 
 ---
@@ -35,96 +38,110 @@ Completed in 2022
 ## Projects
 
 ### Java Programming Projects
-- Applied object-oriented programming principles  
-- Worked with loops, conditionals, arrays, and methods  
-- Solved structured programming problems through practical assignments  
+- Applied object-oriented programming principles
+- Worked with loops, conditionals, arrays, and methods
+- Solved structured programming problems through practical assignments
 
 ### Web Development Projects
-- Developed responsive web pages using HTML and CSS  
-- Implemented JavaScript for interactivity and form validation  
-- Connected PHP to MySQL databases for data storage and retrieval  
-- Designed UI wireframes and prototypes using Figma before development  
+- Developed responsive web pages using HTML and CSS
+- Implemented JavaScript for interactivity and form validation
+- Connected PHP to MySQL databases for data storage and retrieval
+- Designed UI wireframes and prototypes using Figma before development
 
 ---
 
 ## References
+**Meagan Hamman**
+- Email: `hammanm@cput.ac.za`
+- Phone: 083 381 9056
 
-**Meagan Hamman**  
-- Email: hammanm@cput.ac.za  
-- Phone: 083 381 9056  
+**Itumeleng Maine**
+- Email: `mainei@cput.ac.za`
+- Phone: 060 581 7615
 
-**Itumeleng Maine**  
-- Email: mainei@cput.ac.za  
-- Phone: 060 581 7615  
+---
 
+## Mock Interview
 
-## 🎥 Demo Video
+*Caption: Still from my mock interview video, recorded to demonstrate my communication and presentation skills.*
 
-Click the image below to watch my mock interview.
+![Mock Interview](images/mock-interview.png)
 
-[![Mock Interview](https://img.youtube.com/vi/dz62FRYtydU/hqdefault.jpg)](https://youtube.com/shorts/dz62FRYtydU)
+---
 
+## Reflection on Coding in Markdown (STAR Method)
 
-##  Reflection on Coding in Markdown (STAR Method)
-
-### Situation
+#### Situation
 I was required to create a digital portfolio using GitHub and present my CV using Markdown formatting.
 
-### Task
+#### Task
 My task was to learn Markdown syntax and use it effectively to structure and present my CV in a clean and professional way.
 
-### Action
+#### Action
 I researched Markdown syntax and practiced using headings, lists, and links. I structured my CV using proper formatting techniques to ensure readability and organization. I also tested how the content displays on GitHub to make improvements.
 
-### Result
+#### Result
 I successfully created a well-structured CV using Markdown. It is easy to read, visually organized, and meets the requirements of the assessment. I also improved my ability to document and present content clearly using developer tools.
 
+---
 
-##  Reflection on Mock Interview Video (STAR Method)
+## Reflection on Mock Interview Video (STAR Method)
 
-### Situation
+#### Situation
 As part of my portfolio, I had to record a mock interview video to demonstrate my communication and presentation skills.
 
-### Task
+#### Task
 My task was to prepare for interview questions, present myself professionally, and clearly communicate my skills and experiences.
 
-### Action
+#### Action
 I practiced common interview questions and planned my answers. During the recording, I focused on speaking clearly, maintaining good posture, and presenting my skills confidently. I reviewed the video and made improvements where needed.
 
-### Result
+#### Result
 I was able to present myself in a professional and confident manner. The video shows my ability to communicate effectively and reflect on my skills. This experience helped me improve my interview readiness and self-confidence.
 
-##  Reflection on Using GitHub Pages (STAR Method)
+---
 
-### Situation
+## Reflection on Using GitHub Pages (STAR Method)
+
+#### Situation
 I needed to publish my digital portfolio online using GitHub Pages.
 
-### Task
-My task was to deploy my GitHub repository as a live website and ensure that my portfolio is accessible via a public link.
+#### Task
+My task was to deploy my GitHub repository as a live website and ensure that my portfolio is accessible online.
 
-### Action
-I created a GitHub repository and uploaded my Markdown files. I then enabled GitHub Pages in the repository settings and selected the main branch. I tested the live link to ensure everything displayed correctly.
+#### Action
+I created a GitHub repository and uploaded my Markdown files. I then enabled GitHub Pages in the repository settings and selected the main branch. I tested the live site to ensure everything displayed correctly.
 
-### Result
-I successfully published my portfolio online using GitHub Pages. The portfolio is accessible through a link and presents my work professionally. I also gained practical experience in deploying web content.
+#### Result
+I successfully published my portfolio online using GitHub Pages. The portfolio presents my work professionally. I also gained practical experience in deploying web content.
 
+---
 
-## Agile Logbook: UniMarket
+# Agile Logbook: UniMarket
 
 ### 1. Overview & Artifact Collection (Collect)
-During the development of the **UniMarket** platform, daily Agile standups were recorded to track task completion, set upcoming goals, and identify operational blockers or risks across key project sprints.
+During the development of the **UniMarket** platform, daily Agile standups were recorded to track task completion, set upcoming goals, and identify operational blockers or risks across key project sprints. The logbook pages for each sprint are shown below.
 
-* **Sprint 1: UI/UX Research & Navigation Mapping (21–24 July 2026)**
-  * **Completed:** Analysed marketplace app design patterns familiar to university students and mapped out core navigation flows.
-  * **Logbook Evidence:** [View Logbook: 21–24 July 2026](./logbooks/Karabo_Mpalakane_Logbook_21-24_July_2026.pdf)
+#### Sprint 1: UI/UX Research & Navigation Mapping (21–24 July 2026)
+**Completed:** Analysed marketplace app design patterns familiar to university students and mapped out core navigation flows.
 
-* **Sprint 2: Walkthrough Presentation & Visual Consistency (28–31 July 2026)**
-  * **Completed:** Finalised the navigation map, created my part of the user journey walkthrough slides showing how students buy and sell items safely, and worked with the team towards one consistent design style.
-  * **Logbook Evidence:** [View Logbook: 28–31 July 2026](./logbooks/Karabo_Mpalakane_Logbook_28-31_July_2026.pdf)
+*Logbook evidence: my daily standup entries for 21–24 July 2026.*
 
-* **Sprint 3: Business Model, Partnerships & Final Pitch (4–7 August 2026)**
-  * **Completed:** Researched campus partners, designed subscription model comparison graphics, and rehearsed timed pitches.
-  * **Logbook Evidence:** [View Logbook: 4–7 August 2026](./logbooks/Karabo_Mpalakane_Logbook_4-7_August_2026.pdf)
+![Logbook 21–24 July 2026](images/logbook-21-24-july.png)
+
+#### Sprint 2: Walkthrough Presentation & Visual Consistency (28–31 July 2026)
+**Completed:** Finalised the navigation map, created my part of the user journey walkthrough slides showing how students buy and sell items safely, and worked with the team towards one consistent design style.
+
+*Logbook evidence: my daily standup entries for 28–31 July 2026, including the screen-count and time-management blockers.*
+
+![Logbook 28–31 July 2026](images/logbook-28-31-july.png)
+
+#### Sprint 3: Business Model, Partnerships & Final Pitch (4–7 August 2026)
+**Completed:** Researched campus partners, designed subscription model comparison graphics, and rehearsed timed pitches.
+
+*Logbook evidence: my daily standup entries for 4–7 August 2026.*
+
+![Logbook 4–7 August 2026](images/logbook-4-7-august.png)
 
 ---
 
@@ -132,8 +149,13 @@ During the development of the **UniMarket** platform, daily Agile standups were 
 From our daily logs, three key artifacts were selected as primary evidence of Agile execution:
 1. **App Navigation Map & Walkthrough Slides (July 2026):** Proof of user-centred design planning, breaking down complex features into intuitive user paths.
 2. **Subscription Model Tier Graphics & Pitch Deck (August 2026):** Demonstrates financial and operational planning, translating platform monetisation concepts into visual models.
-3. **Team Trello Board (July–August 2026):** Shared evidence of the team's completed tasks, including UX & UI Design, Discovery & Research and UI Design System. [View the UniMarket Trello board](https://trello.com/b/HI2GaCZ5/unimarket?classId=f5994848-7838-4e85-89a6-2e3fa5e010df&assignmentId=db17074e-4572-4737-acb7-1bd71e259fa0&submissionId=fae0da5f-cad8-303f-fbae-ba542069202a)
+3. **Team Trello Board (July–August 2026):** Shared evidence of the team's completed tasks, including UX & UI Design, Discovery & Research and UI Design System.
 
+*Caption: The UniMarket Trello board, showing the team's completed work (July–August 2026).*
+
+![Trello board overview](images/trello-board-overview.png)
+
+---
 
 ### 3. Structured Agile Reflection (Reflect): STAR Method
 
@@ -157,7 +179,7 @@ The walkthrough slides stayed clear and uncrowded, the pricing tiers were easy t
 
 ---
 
-## Agile Team Charter
+# Agile Team Charter
 
 ### Reflection (STAR Method)
 
@@ -177,16 +199,23 @@ The slides had a unified look, and the UI Design System card on our shared Trell
 
 *Caption: Team roles as agreed in our charter.*
 
-<img width="930" height="336" alt="Team roles" src="https://github.com/user-attachments/assets/f1a0cf72-2f0e-4077-9310-fbfeafb57f43" />
+![Team roles](images/team-roles.png)
 
-UniMarket Trello board: UI Design System card (100% complete), showing the design standards the team agreed on.
+*Caption: UniMarket Trello board, UI Design System card (100% complete), showing the design standards the team agreed on.*
 
-[View Logbook: 28–31 July 2026](./logbooks/Karabo_Mpalakane_Logbook_28-31_July_2026.pdf)
-[View Logbook: 4–7 August 2026](./logbooks/Karabo_Mpalakane_Logbook_4-7_August_2026.pdf)
+![Trello UI Design System card](images/trello-ui-design-system-card.png)
+
+*Caption: Logbook entries, 28–31 July 2026.*
+
+![Logbook 28–31 July 2026](images/logbook-28-31-july.png)
+
+*Caption: Logbook entries, 4–7 August 2026.*
+
+![Logbook 4–7 August 2026](images/logbook-4-7-august.png)
 
 ---
 
-## User Stories and Tasks
+# User Stories and Tasks
 
 ### Reflection (STAR Method)
 
@@ -228,11 +257,13 @@ The flow matched what my teammates had built, and the slides explained the stude
 
 ![Profile screen](images/profile.png.png)
 
-[View Logbook: 28–31 July 2026](./logbooks/Karabo_Mpalakane_Logbook_28-31_July_2026.pdf)
+*Caption: Logbook entries, 28–31 July 2026.*
+
+![Logbook 28–31 July 2026](images/logbook-28-31-july.png)
 
 ---
 
-## Product Backlog
+# Product Backlog
 
 ### Reflection (STAR Method)
 
@@ -250,18 +281,23 @@ The walkthrough covered the key journey without becoming crowded, and the pitch 
 
 ### Evidence
 
-UniMarket Trello board, Completed list: UX & UI Design, Discovery & Research, Conduct Survey & Data Collection, Data Analysis & Insights.
+Completed list on the UniMarket Trello board: UX & UI Design, Discovery & Research, Conduct Survey & Data Collection, Data Analysis & Insights.
 
 *Caption: Completed Trello cards showing the priorities we delivered.*
 
-<img width="1600" height="705" alt="Trello board completed list" src="https://github.com/user-attachments/assets/8078ebda-f61b-46de-ac92-e9c959f68795" />
+![Trello board completed list](images/trello-completed-list.png)
 
-[View Logbook: 28–31 July 2026](./logbooks/Karabo_Mpalakane_Logbook_28-31_July_2026.pdf)
-[View Logbook: 4–7 August 2026](./logbooks/Karabo_Mpalakane_Logbook_4-7_August_2026.pdf)
+*Caption: Logbook entries, 28–31 July 2026.*
+
+![Logbook 28–31 July 2026](images/logbook-28-31-july.png)
+
+*Caption: Logbook entries, 4–7 August 2026.*
+
+![Logbook 4–7 August 2026](images/logbook-4-7-august.png)
 
 ---
 
-## Sprint Backlog
+# Sprint Backlog
 
 ### Reflection (STAR Method)
 
@@ -275,16 +311,14 @@ My sprint tasks were to finish the navigation map, create my part of the walkthr
 We decided to show only the key user journey so the slides would not be crowded. We rehearsed together, gave each other feedback on pace and clarity, and prepared backup points for questions. In August, we faced the same challenge with the partnership pitch, so we timed each section and agreed which points to cut to fit the time limit.
 
 #### Result
-We completed all three sprint tasks within the week, and our presentations were paced and prepared for questions. I learned that a sprint backlog works best when the tasks are realistic and the team reviews its progress at every standup.
+We completed all three sprint tasks within the week, and our presentations were paced and prepared for questions. I learned that a sprint backlog works best when tasks are realistic and the team reviews its progress at every standup.
 
 ### Evidence
 
-**Logbook entries:** the 28–31 July and 4–7 August logbooks record the screen-count and time-management blockers and how we resolved them.
+*Caption: Logbook entries, 28–31 July 2026, recording the screen-count and time-management blockers and how we resolved them.*
 
-[View Logbook: 28–31 July 2026](./logbooks/Karabo_Mpalakane_Logbook_28-31_July_2026.pdf)
-[View Logbook: 4–7 August 2026](./logbooks/Karabo_Mpalakane_Logbook_4-7_August_2026.pdf)
+![Logbook 28–31 July 2026](images/logbook-28-31-july.png)
 
-**Trello board:** completed cards showing the sprint tasks finished.
+*Caption: Logbook entries, 4–7 August 2026, recording how we timed each section and agreed which points to cut.*
 
-[View the UniMarket Trello board](https://trello.com/b/HI2GaCZ5/unimarket?classId=f5994848-7838-4e85-89a6-2e3fa5e010df&assignmentId=db17074e-4572-4737-acb7-1bd71e259fa0&submissionId=fae0da5f-cad8-303f-fbae-ba542069202a)
-
+![Logbook 4–7 August 2026](images/logbook-4-7-august.png)
