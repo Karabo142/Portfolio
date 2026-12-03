@@ -11,17 +11,19 @@
 ---
 
 ## Professional Summary
+
 Dedicated ICT in Multimedia student with a strong interest in software development, data analysis, and multimedia technologies. Passionate about building responsive web applications and solving real-world problems through technology. Focused on clean code, user-friendly design, and performance optimization. Seeking opportunities to gain practical experience and grow as a software developer.
 
 ---
 
 ## Education
-**Diploma in ICT: Multimedia Applications**
-Cape Peninsula University of Technology
+
+**Diploma in ICT: Multimedia Applications**  
+Cape Peninsula University of Technology  
 2024 – Present (Final Year)
 
-**National Senior Certificate (Matric)**
-Oosrand Secondary School
+**National Senior Certificate (Matric)**  
+Oosrand Secondary School  
 Completed in 2022
 
 ---
@@ -51,6 +53,7 @@ Completed in 2022
 ---
 
 ## References
+
 **Meagan Hamman**
 - Email: `hammanm@cput.ac.za`
 - Phone: 083 381 9056
@@ -120,33 +123,39 @@ I successfully published my portfolio online using GitHub Pages. The portfolio p
 # Agile Logbook: UniMarket
 
 ### 1. Overview & Artifact Collection (Collect)
+
 During the development of the **UniMarket** platform, daily Agile standups were recorded to track task completion, set upcoming goals, and identify operational blockers or risks across key project sprints. The logbook pages for each sprint are shown below.
 
 #### Sprint 1: UI/UX Research & Navigation Mapping (21–24 July 2026)
+
 **Completed:** Analysed marketplace app design patterns familiar to university students and mapped out core navigation flows.
 
 *Logbook evidence: my daily standup entries for 21–24 July 2026.*
 
-![Logbook 21–24 July 2026](images/logbook-21-24-july.png)
+![Logbook 21–24 July 2026](images/Logbook%2C%2021%E2%80%9324%20July.png)
 
 #### Sprint 2: Walkthrough Presentation & Visual Consistency (28–31 July 2026)
+
 **Completed:** Finalised the navigation map, created my part of the user journey walkthrough slides showing how students buy and sell items safely, and worked with the team towards one consistent design style.
 
 *Logbook evidence: my daily standup entries for 28–31 July 2026, including the screen-count and time-management blockers.*
 
-![Logbook 28–31 July 2026](images/logbook-28-31-july.png)
+![Logbook 28–31 July 2026](images/Logbook%2C%2028%E2%80%9331%20July.png)
 
 #### Sprint 3: Business Model, Partnerships & Final Pitch (4–7 August 2026)
+
 **Completed:** Researched campus partners, designed subscription model comparison graphics, and rehearsed timed pitches.
 
 *Logbook evidence: my daily standup entries for 4–7 August 2026.*
 
-![Logbook 4–7 August 2026](images/logbook-4-7-august.png)
+![Logbook 4–7 August 2026](images/Logbook%2C%204%E2%80%937%20August.png)
 
 ---
 
 ### 2. Evidence Selection & Critical Evaluation (Select)
+
 From our daily logs, three key artifacts were selected as primary evidence of Agile execution:
+
 1. **App Navigation Map & Walkthrough Slides (July 2026):** Proof of user-centred design planning, breaking down complex features into intuitive user paths.
 2. **Subscription Model Tier Graphics & Pitch Deck (August 2026):** Demonstrates financial and operational planning, translating platform monetisation concepts into visual models.
 3. **Team Trello Board (July–August 2026):** Shared evidence of the team's completed tasks, including UX & UI Design, Discovery & Research and UI Design System.
@@ -174,8 +183,9 @@ The walkthrough slides stayed clear and uncrowded, the pricing tiers were easy t
 ---
 
 ### 4. Synthesis & Connections (Connect)
-* **Connection to User Stories & Backlog:** Daily standup tasks reflected items in our Product and Sprint Backlogs, such as defining screen navigation flows and deciding the walkthrough scope.
-* **Connection to Team Charter & Collaboration:** Transparent tracking of blockers and tasks kept everyone aware of what each person was working on, and we agreed as a team who would answer which questions during the pitch.
+
+- **Connection to User Stories & Backlog:** Daily standup tasks reflected items in our Product and Sprint Backlogs, such as defining screen navigation flows and deciding the walkthrough scope.
+- **Connection to Team Charter & Collaboration:** Transparent tracking of blockers and tasks kept everyone aware of what each person was working on, and we agreed as a team who would answer which questions during the pitch.
 
 ---
 
@@ -207,11 +217,11 @@ The slides had a unified look, and the UI Design System card on our shared Trell
 
 *Caption: Logbook entries, 28–31 July 2026.*
 
-![Logbook 28–31 July 2026](images/logbook-28-31-july.png)
+![Logbook 28–31 July 2026](images/Logbook%2C%2028%E2%80%9331%20July.png)
 
 *Caption: Logbook entries, 4–7 August 2026.*
 
-![Logbook 4–7 August 2026](images/logbook-4-7-august.png)
+![Logbook 4–7 August 2026](images/Logbook%2C%204%E2%80%937%20August.png)
 
 ---
 
@@ -259,7 +269,7 @@ The flow matched what my teammates had built, and the slides explained the stude
 
 *Caption: Logbook entries, 28–31 July 2026.*
 
-![Logbook 28–31 July 2026](images/logbook-28-31-july.png)
+![Logbook 28–31 July 2026](images/Logbook%2C%2028%E2%80%9331%20July.png)
 
 ---
 
@@ -289,11 +299,11 @@ Completed list on the UniMarket Trello board: UX & UI Design, Discovery & Resear
 
 *Caption: Logbook entries, 28–31 July 2026.*
 
-![Logbook 28–31 July 2026](images/logbook-28-31-july.png)
+![Logbook 28–31 July 2026](images/Logbook%2C%2028%E2%80%9331%20July.png)
 
 *Caption: Logbook entries, 4–7 August 2026.*
 
-![Logbook 4–7 August 2026](images/logbook-4-7-august.png)
+![Logbook 4–7 August 2026](images/Logbook%2C%204%E2%80%937%20August.png)
 
 ---
 
@@ -317,8 +327,8 @@ We completed all three sprint tasks within the week, and our presentations were 
 
 *Caption: Logbook entries, 28–31 July 2026, recording the screen-count and time-management blockers and how we resolved them.*
 
-![Logbook 28–31 July 2026](images/logbook-28-31-july.png)
+![Logbook 28–31 July 2026](images/Logbook%2C%2028%E2%80%9331%20July.png)
 
 *Caption: Logbook entries, 4–7 August 2026, recording how we timed each section and agreed which points to cut.*
 
-![Logbook 4–7 August 2026](images/logbook-4-7-august.png)
+![Logbook 4–7 August 2026](images/Logbook%2C%204%E2%80%937%20August.png)
