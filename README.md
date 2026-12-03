@@ -209,11 +209,7 @@ The slides had a unified look, and the UI Design System card on our shared Trell
 
 *Caption: Team roles as agreed in our charter.*
 
-![Team roles](images/team-roles.png)
-
-*Caption: UniMarket Trello board, UI Design System card (100% complete), showing the design standards the team agreed on.*
-
-![Trello UI Design System card](images/trello-ui-design-system-card.png)
+![Team roles](images/team-roles.jpeg)
 
 *Caption: Logbook entries, 28–31 July 2026.*
 
