@@ -66,11 +66,9 @@ Completed in 2022
 
 ## Mock Interview
 
-*Caption: Still from my mock interview video, recorded to demonstrate my communication and presentation skills.*
+*Caption: My mock interview video, recorded to demonstrate my communication and presentation skills.*
 
-\<div align="center">   \<iframe     width="560"     height="315"     src="[https://www.youtube.com/embed/dz62FRYtydU](https://www.youtube.com/embed/dz62FRYtydU)"     title="My Mock Interview Video"     frameborder="0"     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"     allowfullscreen>   \</iframe> \</div>
-
-
+[![Watch my mock interview](https://img.youtube.com/vi/dz62FRYtydU/hqdefault.jpg)](https://www.youtube.com/watch?v=dz62FRYtydU)
 ---
 
 ## Reflection on Coding in Markdown (STAR Method)
