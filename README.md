@@ -291,8 +291,6 @@ Completed list on the UniMarket Trello board: UX & UI Design, Discovery & Resear
 
 *Caption: Completed Trello cards showing the priorities we delivered.*
 
-![Trello board completed list](images/trello-completed-list.png)
-
 *Caption: Logbook entries, 28–31 July 2026.*
 
 ![Logbook 28–31 July 2026](images/Logbook%2C%2028%E2%80%9331%20July.png)
