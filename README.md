@@ -134,15 +134,6 @@ From our daily logs, three key artifacts were selected as primary evidence of Ag
 2. **Subscription Model Tier Graphics & Pitch Deck (August 2026):** Demonstrates financial and operational planning, translating platform monetisation concepts into visual models.
 3. **Team Trello Board (July–August 2026):** Shared evidence of the team's completed tasks, including UX & UI Design, Discovery & Research and UI Design System. [View the UniMarket Trello board](https://trello.com/b/HI2GaCZ5/unimarket?classId=f5994848-7838-4e85-89a6-2e3fa5e010df&assignmentId=db17074e-4572-4737-acb7-1bd71e259fa0&submissionId=fae0da5f-cad8-303f-fbae-ba542069202a)
 
-*Caption: Navigation map and walkthrough slides, showing how I broke complex features into simple user paths (July 2026).*
-
-![Navigation map](images/navigation-map.png)
-
-*Caption: Subscription tier graphics, showing the pricing options side by side so they are easy to compare (August 2026).*
-
-![Subscription tier graphics](images/subscription-tiers.png)
-
----
 
 ### 3. Structured Agile Reflection (Reflect): STAR Method
 
