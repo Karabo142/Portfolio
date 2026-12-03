@@ -68,7 +68,8 @@ Completed in 2022
 
 *Caption: Still from my mock interview video, recorded to demonstrate my communication and presentation skills.*
 
-![Mock Interview](images/mock-interview.png)
+\<div align="center">   \<iframe     width="560"     height="315"     src="[https://www.youtube.com/embed/dz62FRYtydU](https://www.youtube.com/embed/dz62FRYtydU)"     title="My Mock Interview Video"     frameborder="0"     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"     allowfullscreen>   \</iframe> \</div>
+
 
 ---
 
